@@ -1,0 +1,9 @@
+# Versions below are the ones kokoro-audiobook-generator.py was tested with (Python 3.10).
+# Only packages the script imports directly are listed; torch, misaki, transformers etc. come in via kokoro.
+
+kokoro==0.9.4
+nltk==3.9.1
+numpy==1.26.4
+# soundfile bundles libsndfile 1.2.x, which is what provides the MP3 encoder (no ffmpeg needed).
+soundfile==0.13.1
+tqdm==4.67.3

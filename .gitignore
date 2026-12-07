@@ -1,0 +1,27 @@
+# Generated audio and output folders
+*_audio_*/
+*.mp3
+*.wav
+*.wav.tmp
+*.opus
+*.m4a
+*.m4b
+
+# Books and other input text (keep requirements.txt)
+*.txt
+!requirements.txt
+*.epub
+*.mobi
+*.azw3
+*.pdf
+*.jpg
+*.jpeg
+*.png
+
+# Python
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.venv/
+venv/
+.env
